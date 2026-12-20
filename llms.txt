@@ -1,4 +1,4 @@
-Information current as of: 2026-10-16
+Information current as of: 2026-12-20
 
 # Dimitrios Panagopoulos, PhD | Data Science Leader & Research Mathematician
 > Data Science Leader specializing in bridging PhD-level mathematical theory with C-suite executive strategy. Expert in Generative AI (RAG), Graph Data Science, and Scalable AI Governance.
@@ -20,8 +20,10 @@ I am a Data Science Leader and PhD Research Mathematician specializing in transl
 
 # experience
 - **EY Greece** | Senior Manager, Data Analytics & AI (2016 – Present)
-  - Subject Matter Expert for complex Synthetic/Hypersynthetic Data Platform evaluation and security testing (2026).
+  - Delivered a Generative Optimization Engine project for the pharmaceutical sector (2026).
   - Led AI use-case evaluation and implementation planning for a Middle Eastern sovereign wealth fund (2026).
+  - Subject Matter Expert for complex Synthetic/Hypersynthetic Data Platform evaluation and security testing (2026).
+  - Implemented an AI-enabled process-transformation framework using modular AI agents for a major Nordic energy company (2026).
 - **NKUA / AUEB** | Part-time Lecturer, ML & AI (2022 – Present)
 - **Eureka Module** | Founder & Lead Data Scientist (2013 – 2016)
 
